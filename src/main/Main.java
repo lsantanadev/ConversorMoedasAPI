@@ -10,7 +10,7 @@ public class Main {
 
         Scanner sc = new Scanner(System.in);
         ConsultaMoeda consulta = new ConsultaMoeda();
-        int opcao = 0;
+        int opcao;
 
         String menu = """
                 *************************************************
