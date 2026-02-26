@@ -25,8 +25,7 @@ A aplicação funciona via linha de comandos e oferece um menu interativo com as
 - `[ 5 ]` Sair da aplicação
 
 ## 📁 Acesso ao Projeto
-Podes aceder ao código fonte deste projeto clonando este repositório diretamente para a tua máquina local:
-
+Você pode acessar o código-fonte deste projeto clonando este repositório diretamente para a sua máquina local:
 ```bash
 git clone [https://github.com/lsantanadev/ConversorMoedasAPI.git](https://github.com/lsantanadev/ConversorMoedasAPI.git)
 
